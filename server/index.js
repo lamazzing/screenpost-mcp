@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const readline = require('node:readline');
 
-const VERSION = '1.0.1';
+const VERSION = '1.0.2';
 
 const DEFAULT_HELPER = '/Applications/ScreenPost.app/Contents/Helpers/screenpost-mcp';
 // SCREENPOST_MCP_HELPER exists for local testing only; normal use needs no env.
